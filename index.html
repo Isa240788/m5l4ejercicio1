@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- CSS Interno -->
+    <link rel="stylesheet" href="style.css">
+    <!-- titulo -->
+    <title>Callback</title>
+</head>
+<body>
+    <!-- contenedor principal -->
+    <main class="contenedor">
+        <!-- Título Principal -->
+        <h1>Callback🔥</h1>
+        <!-- Descripción -->
+        <p>Un callback es una función que se pasa como argumento a otra función y se ejecuta después de que se completa una tarea específica.</p>
+
+        <!-- Sección 1: Validar un número -->
+        <section class="section">
+            <!-- Título secundario -->
+            <h2>Validar un número 🔢</h2>
+            <!-- Instrucción  -->
+            <p>Este formulario valida si un número lo que se ingresó en el campo.</p>
+
+            <!-- formulario  -->
+            <form class="form" id="form-validar">
+                <label for="numero-validar">Ingresa un número:</label>
+                <input type="text" id="numero-validar" placeholder="ej:1234">
+                <button id="btnValidar" type="submit">Validar</button>
+            </form>
+
+            <!-- Visibilidad del resultado a la función callback -->
+            <p id="resultado-validar">
+            </p>
+        </section>
+
+        <!-- Sección 2: Calcular y avisar -->
+        <section class="section">
+            <!-- Título secundario -->
+            <h2>Calcular y avisar 🧮</h2>
+            <!-- Instrucción  -->
+            <p>Este formulario calcula la sumatoria de los números impares que hay entre 1 y n.</p>
+            <!-- formulario  -->
+            <form class="form" id="form-impares">
+                <label for="numero-impares">Ingresa un número:</label>
+                <input type="number" id="numero-impares" name="numero-impares" min="1">
+                <button type="submit">Validar</button>
+            </form>
+            <!-- Visibilidad del resultado a la función callback -->
+            <p id="resultado-impares">
+            </p>
+        </section>
+
+
+        <!-- Sección : Calcular y avisar variable-->
+        <section class="section">
+            <!-- Título secundario -->
+            <h2>Calcular y avisar II 🧮</h2>
+            <!-- Instrucción  -->
+            <p>Este formulario calcula la sumatoria de los números que hay entre 1 y n.</p>
+            <!-- formulario  -->
+            <form class="form" id="form-sucesivas">
+                <label for="numero-sucesivas">Ingresa un número:</label>
+                <input type="number" id="numero-sucesivas" name="numero-sucesivas" required min="1">
+                <button type="submit">Validar</button>
+            </form>
+            <!-- Visibilidad del resultado a la función callback -->
+            <p id="resultado-sucesivas">
+            </p>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
